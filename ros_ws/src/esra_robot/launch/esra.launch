@@ -1,0 +1,11 @@
+<launch>
+  <!-- roslaunch esra_robot esra.launch robot_host:=192.168.1.106 credentials:=/path/to/key.json -->
+  <arg name="robot_host" default="$(optenv ESRA_ROBOT_HOST)" />
+  <arg name="serial_port" default="" />
+  <arg name="credentials" default="$(optenv GOOGLE_APPLICATION_CREDENTIALS)" />
+  <node pkg="esra_robot" type="esra_node.py" name="esra" output="screen">
+    <param name="robot_host" value="$(arg robot_host)" />
+    <param name="serial_port" value="$(arg serial_port)" />
+    <param name="credentials" value="$(arg credentials)" />
+  </node>
+</launch>
