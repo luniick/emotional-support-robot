@@ -1,0 +1,5 @@
+# robot side (installed next to ROS Noetic, Python 3.8)
+firebase-admin>=6.0
+pymycobot>=3.0
+# tests
+pytest>=7

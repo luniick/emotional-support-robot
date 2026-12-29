@@ -1,0 +1,15 @@
+# catkin build output
+ros_ws/build/
+ros_ws/devel/
+ros_ws/install/
+ros_ws/logs/
+ros_ws/.catkin_tools/
+
+# credentials must never be committed
+*.json
+!package.json
+.env
+
+__pycache__/
+.pytest_cache/
+*.pyc
